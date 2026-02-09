@@ -1,83 +1,137 @@
-# Hi, I'm Tristan!
+# Hi, I'm Tristan Itoh 👋
 
-I'm a student, self-taught tinkerer, and developer who loves building things—from code to robots to go-karts. I usually work with my brothers (we're triplets!) on most projects, and I'm always chasing the next weird idea that pops into my head.
+**Embedded Systems & Robotics Engineer** | Phoenix, AZ
 
----
-
-## 🐶 Robotic Dog (Lead Mobile App Dev)
-A programmable, Bluetooth-controlled robotic dog designed as an educational tool.  
-I led the mobile app development, focusing on making a user-friendly interface and reliable Bluetooth comms between the app and the robot’s microcontroller.
-
-**Tech:** React Native (Expo), TypeScript, NativeWind, Firebase, BLE  
-[GitHub Link Placeholder]  
-![Robotic Dog Photo Placeholder]()
+I'm a robotics and embedded systems engineer passionate about building custom robots, hybrid electric vehicles, and mobile applications. Currently studying at Desert Vista High School, I love combining hardware and software to create interactive, intelligent systems.
 
 ---
 
-## 📊 Smart GPA Calculator (Front End, FBLA 2023)
-Built for FBLA’s Intro to Programming competition in 2023.  
-An interactive GPA tracker/calculator made with React and Next.js, focused on a clean UI and ease of use.
+## 🛠️ Technical Skills
 
-**Tech:** React, Next.js  
-[GitHub Link Placeholder]  
-![GPA Calculator Screenshot Placeholder]()
+**Programming & Development**
+- Python, Java, Lua, JavaScript
+- React/Next.js, React Native (Expo)
 
----
+**Embedded Systems & Hardware**
+- ESP32, Arduino, Raspberry Pi
+- Bluetooth Low Energy (BLE)
+- PCB Design, CAD (Fusion 360)
 
-## 🤖 Gobber: Voice Assistant Robot
-A desktop voice assistant robot with a personality—runs on custom hardware and custom code.  
-Did all the design and engineering, including 3D design for the body, wiring up the electronics, and writing the firmware/software.  
-ESP32 acts as the hardware bridge, with Python running voice recognition and AI on the computer.
-
-**Tech:** ESP32, Python, OpenAI Whisper, Gemini, ElevenLabs  
-[GitHub Link Placeholder]  
-![Gobber Photo Placeholder]()
+**AI & Robotics**
+- Robot Prototyping
+- Reinforcement Learning
+- Human-Robot Interaction
 
 ---
 
-## 🛻 Hybrid Truck Kart
-A custom hybrid go-kart styled like a mini truck, with both gas and electric drive.  
-Built the frame from salvaged steel, welded it myself, and integrated hoverboard motors and batteries for a hybrid powertrain.  
-Why? I wanted to build a full-sized hybrid vehicle someday, so this is my practice project.
+## 🚀 Featured Projects
 
-**Specs:**  
-- 49cc 2-stroke engine (rear axle)  
-- 2x 400w hoverboard motors (front wheels, BLDC)  
-- Custom-made cargo bed  
-- Salvaged, repurposed electronics
+### 🤖 Interactive AI Voice Assistant Robot
+*September 2024 - Present*
 
-**Challenges:** hybrid powertrain, frame stability, steering design  
-[Photos Placeholder]()  
-[GitHub Link Placeholder]()
+![AI Voice Assistant Robot](link-to-your-image.jpg)
 
----
+A custom AI voice assistant robot with wake-word activation and real-time voice interaction.
 
-## 🎮 Roblox Games
-I make games on Roblox—handling programming, design, and art myself.  
-[Roblox Game Link Placeholder #1]()  
-[Roblox Game Link Placeholder #2]()
+**Key Features:**
+- Wake-word activation system
+- Integrated OpenAI Whisper for speech recognition
+- Gemini AI for natural language processing
+- ElevenLabs for voice synthesis
+- Custom CAD-designed robot body
+- ESP32-S3 firmware for real-time audio I/O over Wi-Fi
+
+[View Project](link-to-your-repo) | [Live Demo](link-to-demo)
 
 ---
 
-## 🛠️ Skills
+### 🏎️ Custom-Built Hybrid Go-Kart
+*July 2025 - August 2025*
 
-- **Languages:** JavaScript (TypeScript), Python, Lua, Java
-- **Platforms/Hardware:** Arduino, ESP32, RP2040, custom electronics
-- **Web/App:** React, Next.js, React Native (Expo)
-- **Other:** Firebase, Vercel deploys, welding/fabrication, 3D design
+![Hybrid Go-Kart](link-to-your-image.jpg)
 
----
+A fully custom hybrid go-kart built from the ground up, integrating mechanical, electrical, and power systems.
 
-## 📸 Gallery
+**Highlights:**
+- Complete frame welded and assembled from scratch
+- Integrated engine, electric motors, controllers, and battery systems
+- Hybrid functionality with both gas and electric power
+- Custom structural and electrical system design
 
-(Add photos/screenshots from your projects here!)
-
----
-
-## 🚀 Let's Connect
-- [LinkedIn](https://www.linkedin.com/in/tristan-itoh-0a6946345/)
-- (Add GitHub, Roblox, or other links here)
+[View Project](link-to-your-repo) | [Build Gallery](link-to-photos)
 
 ---
 
-*Always working on something new. Check back for updates!*
+### 🚗 Programmable Robotic Rover with Bluetooth Mobile App
+*June 2025 - July 2025*
+
+![Robotic Rover](link-to-your-image.jpg)
+
+An educational robotic rover with a drag-and-drop programming interface and mobile app control.
+
+**Features:**
+- Drag-and-drop block-coding system
+- Real-time Bluetooth control via mobile app
+- Campaign mode with progressive levels teaching programming concepts
+- Modular component system for customization
+- Built with React Native (Expo) and ESP32
+
+[View Project](link-to-your-repo) | [Download App](link-to-app)
+
+---
+
+## 🎓 Education
+
+**Rio Salado College** (Dual Enrollment)  
+Business Technology, Calculus II, Honors Biology
+
+**Desert Vista High School** | Class of 2027  
+GPA: 3.91 UW / 4.68 W | Gifted Program  
+Relevant Coursework: Calc III/Diff Eq, Advanced Engineering 3, AP Computer Science
+
+---
+
+## 🏆 Certifications & Achievements
+
+- **IT Specialist - Java** (Certiport, Pearson VUE)
+- **AP Computer Science** - Score: 4 (College Board)
+- **Computer Science & Engineering Module** (REC Foundation)
+- **FBLA National Qualifier** - Multiple programming and development awards
+
+---
+
+## 💼 Leadership & Activities
+
+**Future Business Leaders of America** - IT Officer (2025-Present)  
+- Plan weekly meetings and assist members with technical projects
+- Competed at national level in programming events
+
+**Game Development Club** - Founder (2025-Present)  
+- Lead members in game development and programming skill-building
+
+**Hackathons & Exhibitions**
+- Organizing Phoenix hackathon for high school students
+- Exhibited robotics project at **Open Sauce 2025**
+- Qualified for **Undercity hackathon at GitHub HQ**
+
+---
+
+## 📊 GitHub Stats
+
+![Tristan's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in collaborating on robotics, embedded systems, and AI projects. Feel free to reach out!
+
+- 📧 Email: itohtristan@gmail.com
+- 💼 LinkedIn: [your-linkedin-profile](https://linkedin.com/in/your-profile)
+- 🌐 Portfolio: [your-portfolio-site.com](https://your-portfolio-site.com)
+
+---
+
+⭐️ From [TristanItoh](https://github.com/YOUR_USERNAME)
